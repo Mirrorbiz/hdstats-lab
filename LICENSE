@@ -1,0 +1,38 @@
+                                 Apache License
+                           Version 2.0, January 2004
+                        http://www.apache.org/licenses/
+
+   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+
+   1. Definitions.
+      "License" shall mean the terms and conditions for use, reproduction,
+      and distribution as defined by Sections 1 through 9 of this document.
+
+      "Licensor" shall mean the copyright owner or entity authorized by
+      the copyright owner that is granting the License.
+
+   (For the full terms of the Apache License Version 2.0, please refer to:
+   https://www.apache.org/licenses/LICENSE-2.0.txt)
+
+   APPENDIX: How to apply the Apache License to your work.
+
+   Copyright 2026 GWTJ Project Contributors
+
+   Licensed under the Apache License, Version 2.0 (the "License");
+   you may not use this file except in compliance with the License.
+   You may obtain a copy of the License at
+
+       http://www.apache.org/licenses/LICENSE-2.0
+
+   Unless required by applicable law or agreed to in writing, software
+   distributed under the License is distributed on an "AS IS" BASIS,
+   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   See the License for the specific language governing permissions and
+   limitations under the License.
+
+---
+Note on Content Licensing:
+The code (including Python scripts and code cells within Jupyter Notebooks) in this repository is licensed under the Apache License 2.0 as stated above.
+
+The textual content, tutorials, theoretical derivations, and architectural explanations (including Markdown cells within Jupyter Notebooks, Markdown documents like README.md and META_STANDARD.md) are licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License (CC BY-NC-SA 4.0). 
+To view a copy of this license, visit http://creativecommons.org/licenses/by-nc-sa/4.0/.
